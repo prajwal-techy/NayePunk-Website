@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact NayePankh</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="logo">🕊 NayePankh</div>
+    <div class="nav" id="nav">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="projects.html">Projects</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <div class="hamb" onclick="menu()">☰</div>
+  </header>
+
+  <section class="hero" id="home">
+    <div>
+      <h1>Let's Build Impact</h1>
+      <p>Share your interest and we will connect you with volunteering and partnership opportunities.</p>
+      <button onclick="window.location='index.html'">Back to Home</button>
+    </div>
+  </section>
+
+  <section class="reveal">
+    <h2>Contact Us</h2>
+    <p>Have a question, want to volunteer, or want to partner with us? Send your message and our team will reply soon.</p>
+  </section>
+
+  <section class="contact-grid reveal">
+    <div class="contact-card">
+      <h3>Get in Touch</h3>
+      <p>Email: hello@nayePankh.org</p>
+      <p>Phone: +1 234 567 890</p>
+      <p>Location: 123 Hope Lane, Community City</p>
+    </div>
+    <form class="contact-form volunteer-form">
+      <input type="text" name="name" placeholder="Your Name" required>
+      <input type="email" name="email" placeholder="Your Email" required>
+      <textarea name="message" placeholder="How would you like to help?" required></textarea>
+      <button type="submit">Send Message</button>
+      <div class="form-message" id="form-message"></div>
+    </form>
+  </section>
+
+  <footer>
+    <h2>NayePankh Foundation</h2>
+    <p>Together we create impact ❤️</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

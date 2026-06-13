@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects | NayePankh</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="logo">🕊 NayePankh</div>
+    <div class="nav" id="nav">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="projects.html">Projects</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <div class="hamb" onclick="menu()">☰</div>
+  </header>
+
+  <section class="hero" id="home">
+    <div>
+      <h1>Projects That Move Communities</h1>
+      <p>Discover our work in education, healthcare, and environmental action.</p>
+      <button onclick="window.location='contact.html'">Join Our Team</button>
+    </div>
+  </section>
+
+  <section class="reveal">
+    <h2>Filter by focus</h2>
+    <div class="filter-group">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="education">Education</button>
+      <button class="filter-btn" data-filter="healthcare">Healthcare</button>
+      <button class="filter-btn" data-filter="environment">Environment</button>
+    </div>
+  </section>
+
+  <section class="cards project-grid reveal">
+    <div class="card project-card" data-category="education">
+      <h1>📚</h1>
+      <span class="project-tag">Education</span>
+      <h3>Community Classrooms</h3>
+      <p>We build safe learning spaces and run after-school programs for children.</p>
+    </div>
+    <div class="card project-card" data-category="healthcare">
+      <h1>🏥</h1>
+      <span class="project-tag">Healthcare</span>
+      <h3>Health Camps</h3>
+      <p>Mobile clinics deliver preventive care and medicines to remote villages.</p>
+    </div>
+    <div class="card project-card" data-category="environment">
+      <h1>🌱</h1>
+      <span class="project-tag">Environment</span>
+      <h3>Tree Planting</h3>
+      <p>Local teams restore green cover and teach sustainable gardening.</p>
+    </div>
+    <div class="card project-card" data-category="education">
+      <h1>🖥️</h1>
+      <span class="project-tag">Education</span>
+      <h3>Digital Learning</h3>
+      <p>Online classes and study kits help young learners stay connected.</p>
+    </div>
+    <div class="card project-card" data-category="healthcare">
+      <h1>💉</h1>
+      <span class="project-tag">Healthcare</span>
+      <h3>Awareness Drives</h3>
+      <p>We host health education workshops focused on wellness and hygiene.</p>
+    </div>
+    <div class="card project-card" data-category="environment">
+      <h1>♻️</h1>
+      <span class="project-tag">Environment</span>
+      <h3>Clean Water</h3>
+      <p>Water recovery systems support households and help preserve local springs.</p>
+    </div>
+  </section>
+
+  <section class="reveal" id="no-results" style="display:none;">
+    <p>No projects match this filter. Try another category.</p>
+  </section>
+
+  <footer>
+    <h2>NayePankh Foundation</h2>
+    <p>Together we create impact ❤️</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
